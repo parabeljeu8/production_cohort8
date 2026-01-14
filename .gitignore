@@ -1,0 +1,13 @@
+.DS_Store
+.vscode/
+*.zip
+*.csv
+*.xls
+*.xlsx
+*.xlsm
+*.parquet
+*.log
+**/__pycache__/*
+uv.lock
+production-env
+.venv
